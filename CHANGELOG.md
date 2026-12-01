@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v9.11.0-1] - 2026-12-01
+### Changed
+- [#98] Update Gotenberg to v9.11.0
+
 ## [v9.7.0-1] - 2026-11-18
 ### Changed
 - [#94] Update Gotenberg to v9.7.0
