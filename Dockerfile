@@ -1,6 +1,6 @@
 FROM registry.cloudogu.com/official/base:3.24.4-1 AS doguctlbinary
 
-FROM gotenberg/gotenberg:9.11.1-libreoffice
+FROM gotenberg/gotenberg:9.12.0-libreoffice
 
 USER root
 
