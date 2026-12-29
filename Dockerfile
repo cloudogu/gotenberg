@@ -1,4 +1,4 @@
-FROM registry.cloudogu.com/official/base:3.24.4-1 AS doguctlbinary
+FROM registry.cloudogu.com/official/base:3.25.1-1 AS doguctlbinary
 
 FROM gotenberg/gotenberg:9.16.0-libreoffice
 
